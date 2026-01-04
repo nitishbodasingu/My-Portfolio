@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background:rgb(225, 205, 175);
+    color: #333;
+}
+
+header {
+    background: #222;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.hero {
+    height: 70vh;
+    background: linear-gradient(120deg, #d9ded9, #ea8dba);
+    color: rgb(16, 7, 7);
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: left;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #222;
+    color: #fff;
+    cursor: pointer;
+}
+
+.highlight {
+    color: rgb(18, 4, 69);
+}
+
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+.internship-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.internship-card {
+    background: blanchedalmond;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background: #504b02;
+    border: none;
+    color: rgb(3, 7, 24);
+    cursor: pointer;
+}
+
+footer {
+    background: #222;
+    color: rgb(133, 106, 232);
+    text-align: center;
+    padding: 15px;
+}

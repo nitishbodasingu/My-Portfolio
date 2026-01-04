@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Demo</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>My Portfolio</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#profile">Profile</a>
+        <a href="#internship">Internship</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Hello, I'm <span class="highlight">BODASINGU NITISH</span></h2>
+    <p id="typing"></p>
+    <button onclick="scrollToSection('projects')">My Work</button>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+       I am an enthusiastic IT graduate with a strong interest in software development and technology solutions. I enjoy solving problems, learning new tools, and building practical applications. I am currently seeking an opportunity to begin my professional journey in the IT field and grow as a skilled technologist.  .
+    </p>
+</section>
+
+<section id="profile">
+    <h2>Profile</h2>
+    <button onclick="window.open('https://www.linkedin.com/in/nitish-bodasingu-a18650370','_blank')"
+        style="background:#0A66C2;color:white;padding:12px 22px;border:20px;border-radius:6px;border-color: white;">
+  LinkedIn
+</button>
+    <button onclick="window.open('https://github.com/nitishbodasingu','_blank')"
+        style="background:#1c1d1e;color:white;padding:12px 22px;border:20px;border-radius:6px;border-color: white;">
+  github</button>  
+    </button>
+    <button onclick="window.open('https://www.salesforce.com/trailblazer/nbodasingu','_blank')"
+        style="background:green;color:white;padding:12px 22px;border:20px;border-radius:6px;border-color: white;">
+  trailhead</button>  
+
+
+</section>
+
+<section id="internship">
+    <h2>Internship</h2>
+    <div class="internship-container">
+        <div class="internship-card">
+            <h3>Salesforce developer</h3>
+            <img src="Project images/Intership/salesforce.png" alt="Salesforce" width="200"/>
+            <p><b>Description: Experienced in designing and developing Salesforce applications using Apex, Lightning Web Components (LWC), SOQL, and Flows. Skilled in creating custom objects, triggers, classes, and integrations to automate business workflows.</p>
+        </div>
+        <div class="internship-card">
+            <h3>cybersecurity</h3>
+            <img src="Project images/Intership/cybersecurity.png" alt="driver-drowsiness" width="200"/>
+            <p><b>Description:</b>I have practical knowledge of Cybersecurity using Palo Alto Networks NGFW, focusing on securing web applications and network infrastructure. Experienced in configuring security policies, NAT rules, App-ID, User-ID, and monitoring firewall logs to detect and prevent threats.</p>
+        </div>
+       
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project-container">
+        <div class="project-card">
+            <h3>Web portal based car rental system</h3>
+            <img src="Project images/car-rental-system.jpg.jpg" alt="carrentalsystem" width="200"/>
+            <p><b>Description:</b>The project is based on a <b>"Car rental system"</b> in which is useful to the people who are looking for the car in sense of urgency travelling.</p></br>
+            <p><b>Front-end:</b>HTML, CSS.</p></br><b>Back-end:</b>Mysql, JavaScript.</br><b>Server:</b>XAMP.</br></p>
+        </div>
+        <div class="project-card">
+            <h3>Detection of Driver drowsiness using Deep learning</h3>
+            <img src="Project images/driver-drowsiness.jpeg" alt="driver-drowsiness" width="200"/>
+            <p><b>Description:</b> This project is based on <b>"Deep Learning."</b> This project is useful to the drivers, who drives the vehicle for long hours. This Project will make an detection of the faces of the drivers and make them to wakeup inorder to make prevention from the accidents.</p>
+            </br>
+            <p><b>Technologies:</b></br> <b>Keras</b>(for classification) and <b>Opencv</b>(for cam functioning.)</p>
+        </div>
+       
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+        <p id="formMsg"></p>
+    </form>
+</section>
+</body>
+<footer>
+    <p>© 2025 BODASINGU NITISH</p>
+</footer>
+
+
+</html>
